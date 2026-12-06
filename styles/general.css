@@ -1,0 +1,59 @@
+/* IMPORTAR FONTES */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+/* CONTIDO XERAL */
+body {
+    font-family: 'Inter' ,Arial, Helvetica, sans-serif;
+    color: #fff6d6;
+    background: radial-gradient(circle at top, #1b1f3b, #0d0d1a);
+    margin: 0;
+    padding: 0;
+}
+#header {
+    width: 100%;
+    border: none;
+    margin: 0;
+}
+#footer {
+    width: 100%;
+    border: none;
+    margin: 0;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25%;
+    margin: 2rem;
+}
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+.hero img {
+    border-radius: 20px;
+    width: 25rem;
+    height: auto;
+}
+.hero img:hover {
+    transform: scale(1.1);
+}
+main {
+    margin: 5%;
+}
+h2 {
+    color: #e9cd9a;
+}
+a {
+    text-decoration: none;
+    color: #b4a9d4;
+    font-weight: bold;
+}
+a:hover {
+    font-weight: normal;
+    text-decoration: underline;
+    color: #9085ac;
+    transition: 500ms ease;
+}

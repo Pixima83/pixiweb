@@ -1,0 +1,21 @@
+{
+    "name": "Pixima",
+    "start-url": "https://gl.pixima.gal",
+    "theme_color": "#1b1f3b",
+    "background-color": "#0d0d1a",
+    "display": "standalone",
+    "description": "Ola, son Pixima. Nesta app atoparás información sobre o meu traballo e os meus intereses. Porque me descargaches?? En serio",
+    "id": "https://gl.pixima.gal",
+    "icons": [
+        {
+            "src": "../assets/fav/faviconx16.png",
+            "sizes": "16x16",
+            "type": "image/png"
+        },
+        {
+            "src": "../assets/fav/favicon.png",
+            "sizes": "480x480",
+            "type": "image/png",
+        },
+    ]
+}

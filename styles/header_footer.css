@@ -1,0 +1,40 @@
+/* IMPORTAR FONTES */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+/* ESTÉTICA XERAL */
+* {
+    color: white;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: rgba(13, 13, 13, 0.85);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    margin: 0;
+}
+footer {
+    background-color: rgba(13, 13, 13, 0.85);
+    backdrop-filter: blur(12px);
+    padding: 2rem;
+    text-align: center;
+}
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #606080;
+    letter-spacing: 1px;
+}
+/* NAVEGACIÓN */
+nav {
+    display: flex;
+    gap: 4rem;
+}
+nav a {
+    color: #673ab7;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 16px;
+}

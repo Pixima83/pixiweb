@@ -1,0 +1,7 @@
+# Editores usados
+.idea
+.vscode
+.zed
+
+# Segredos
+.env
