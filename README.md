@@ -12,7 +12,8 @@ Este repositorio contén o código usado na miña páxina web persoal, *pixima.g
 
 ## *Ligazón*
 
-> **Importante**: a ligazón leva a unha páxina con un aviso de en costrucción. E dicir, o código desta páxina no está publicado en Internet.
+> **Importante**: a ligazón leva a unha páxina con un aviso de en costrucción. E dicir, o código desta páxina no está publicado en Internet.  
+> **AVISO**: notei que a páxina sufre de bloqueos impostos por *LaLiga*, ante isto lamentablemente non hai moito que poda facer, xa que uso o servizo de CloudFlare Tunnels para non expor a miña IP. Lamento a situación...
 
 [Visitar páxina](https://www.pixima.gal)
 

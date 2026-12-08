@@ -57,3 +57,26 @@ a:hover {
     color: #9085ac;
     transition: 500ms ease;
 }
+.page_header {
+    margin-left: 50px;
+    color: white;
+}
+
+/* Sobre mi */
+.about {
+    display: flex;
+    flex-direction: row;
+}
+.about div {
+    margin: 1rem;
+}
+.mii{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    height: 25%;
+    width: auto;
+}
+.mii:hover {
+    content: url("/assets/img/Emma_mii.gif");
+}
