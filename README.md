@@ -27,7 +27,8 @@ Non é nada moi complexo, as linguaxes usadas son **HTML**, **CSS** e **JavaScri
 
 ### Funcionamento
 
-Para a estructura do servidor uso Docker, creei varios contedores, un por idioma, e un central que redirixe a un idioma dependendo da linguaxe que teña configurado o navegador.
+Para a estructura do servidor uso Docker e Nginx. Nginx detecta o idioma e o redirixe a un subdominio que sirva a páxina no idioma que o usuario teña configurado no navegador. 
+En caso de que o navegador estea configurado nun idioma non soportado, usará o español por defecto
 
 ```mermaid
 flowchart LR

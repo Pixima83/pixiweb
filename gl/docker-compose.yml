@@ -1,6 +1,0 @@
-services:
-  pixiweb-main:
-    build: .
-    ports:
-      - "8086:80"
-    restart: unless-stopped
