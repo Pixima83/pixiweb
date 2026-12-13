@@ -4,7 +4,7 @@
 ![CSS3](https://img.shields.io/badge/CSS-3-1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-JS-F7DF1E)
 ![Docker](https://img.shields.io/badge/Docker-docker-6172FF)
-![Licenza](https://img.shields.io/badge/Liceza-GPLv3-white)
+![Licenza](https://img.shields.io/badge/Liceza-MIT-red)
 ![Estado](https://img.shields.io/badge/Estado-Sen%20publicar-red)
 
 
@@ -38,5 +38,6 @@ flowchart LR
     A(www.pixima.gal) --> D(en.pixima.gal)
     A(www.pixima.gal) --> E(de.pixima.gal)
     A(www.pixima.gal) --> F(lp.pixima.gal)
+    A(www.pixima.gal) --> G(pt.pixima.gal)
 
 ```
