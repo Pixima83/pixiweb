@@ -9,15 +9,13 @@ body {
     margin: 0;
     padding: 0;
 }
-#header {
+#header,  #footer {
     width: 100%;
     border: none;
     margin: 0;
-}
-#footer {
-    width: 100%;
-    border: none;
-    margin: 0;
+    padding: 0;
+    display: block;
+    height: 90px;
 }
 .hero{
     display: flex;
@@ -61,6 +59,12 @@ a:hover {
     margin-left: 50px;
     color: white;
 }
+.long_card {
+    display: inline-block;
+    background: rgba(220, 220, 220, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
 
 /* Sobre mi */
 .about {
@@ -79,4 +83,27 @@ a:hover {
 }
 .mii:hover {
     content: url("/assets/img/Emma_mii.gif");
+}
+
+/* Contacto */
+fieldset {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+label {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #d6d6d6;
+}
+input, textarea {
+    border: white solid 1px;
+    border-radius: 5px;
+    background: rgba(220, 220, 220, 0.05);
+    color: white;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    margin: 1rem;
 }
